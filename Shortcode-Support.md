@@ -3,7 +3,7 @@ PLS supports the use of shortcodes inside enclosed shortcodes, eg:
 [post_link hello-world][some_other_shortcode][/post_link]
 ```
 
-## Shortcodes in _Attributes_
+## Shortcodes in Attributes
 
 Shortcodes are also supported inside all shortcode attribute values.  
 To use in this way, simply use double curly braces around the shortcode instead of square brackets like so:
