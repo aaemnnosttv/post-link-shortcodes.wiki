@@ -18,9 +18,9 @@ All Post Link Shortcodes follow the same basic formula:
 - `img` (`attachment` and post types that support `thumbnail` only)
 
 **`post identifier`**  
-Identifies which post you are targeting.
-Available attributes: `post_id` or `slug` (`post_name`)
-You may also use a [["shorthand" notation|shorthand]] for the post identifier.  
+Identifies which post you are targeting.  Available attributes: `post_id` or `slug` (`post_name`)  
+`post_id` is the most reliable, as the slug can be changed, however slugs are more readable.  
+You may also use a [[shorthand syntax|shorthand]] for the post identifier.  
 > _Not required for_ `archive` _targets_
 
 **`control attributes`** (optional)
