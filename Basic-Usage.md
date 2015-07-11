@@ -17,13 +17,13 @@ All Post Link Shortcodes follow the same basic formula:
 - `src` (`attachment` and post types that support `thumbnail` only)
 - `img` (`attachment` and post types that support `thumbnail` only)
 
-**Post Identifier**  Identifies which post you are targeting.
+**`post identifier`**  
+Identifies which post you are targeting.
 Available attributes: `post_id` or `slug` (`post_name`)
-You may also use a [["shorthand" notation|shorthand]] for the post identifier.
+You may also use a [["shorthand" notation|shorthand]] for the post identifier.  
+> _Not required for_ `archive` _targets_
 
-_Not required for_ `archive` _targets_
-
-**Control Attributes** 
+**`control attributes`** (optional)
 
 A few attributes are reserved for controlling the returned output:
 
@@ -32,7 +32,7 @@ A few attributes are reserved for controlling the returned output:
 - `inner` or `text`
 - `size` (`src` requests only)
 
-**HTML Attributes** 
+**`html attributes`** (optional)
 
 Any non-reserved attribute will be added to the HTML element for those requests which generate HTML.
 > Note: For hyphenated HTML attributes, use an underscores in the attribute name in place of hyphens.  Shortcodes are known to have problems with hyphens in the attribute name (values are fine).  The underscore will be converted to a hyphen.
