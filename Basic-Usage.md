@@ -35,5 +35,5 @@ A few attributes are reserved for controlling the returned output:
 **`html attributes`** (optional)
 
 Any non-reserved attribute will be added to the HTML element for those requests which generate HTML.
-> Note: For hyphenated HTML attributes, use an underscores in the attribute name in place of hyphens.  Shortcodes are known to have problems with hyphens in the attribute name (values are fine).  The underscore will be converted to a hyphen.
+> Note: For hyphenated HTML attributes, use an underscore in the attribute name in place of hyphens.  Shortcodes are known to have problems with hyphens in the attribute name (values are fine).  The underscore will be converted to a hyphen.
 
